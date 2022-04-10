@@ -47,7 +47,8 @@ Go to your personal Github Settings, find "Developer Settings" and click "New Gi
   - Commit statuses to read-write;
 - in Organization permissions set:
   - Members to read-only;
-- no User permissions are necessary,
+- in User permissions set:
+  - Email Addresses to read-only;
 - set "where can this GitHub app be installed" to "Only on this account".
 
 Click "Create GitHub app". Now you need some additional setup:
